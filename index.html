@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Willie Frank Boyd Public Library</title>
+  <meta name="description" content="Official website of the Willie Frank Boyd Public Library serving Lumber City, Georgia." />
+  <style>
+    body{margin:0;font-family:system-ui,Arial;background:#0b0f14;color:#eaf0ff;line-height:1.6}
+    header{position:sticky;top:0;background:#0f172a;border-bottom:1px solid rgba(255,255,255,.12);padding:14px 16px}
+    .wrap{max-width:980px;margin:0 auto;padding:18px 16px 60px}
+    h1{margin:0;font-size:18px}
+    nav{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+    nav a{color:#c7d2fe;text-decoration:none;background:#1f2937;border:1px solid rgba(255,255,255,.10);padding:8px 10px;border-radius:999px;font-size:12px}
+    .card{background:#111827;border:1px solid rgba(255,255,255,.10);border-radius:14px;padding:16px;margin-top:14px}
+    .btn{display:inline-block;margin-top:12px;background:#2563eb;color:white;text-decoration:none;padding:10px 14px;border-radius:10px;font-weight:700}
+    .muted{color:#b9c3d9;font-size:13px}
+    ul{margin:10px 0 0;padding-left:18px}
+    footer{margin-top:20px;color:#94a3b8;font-size:12px}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media (max-width:780px){.row{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap" style="padding:0 16px">
+    <h1>Willie Frank Boyd Public Library</h1>
+    <div class="muted">12 Main Street, Lumber City, Georgia • (407) 692-7867 • williefrankboydpl@gmail.com</div>
+    <nav>
+      <a href="#mission">Mission</a>
+      <a href="#departments">Departments</a>
+      <a href="#access">Access</a>
+      <a href="#donations">Donations</a>
+      <a href="#download">Official PDF</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <h2 style="margin:0 0 8px">Where learning becomes restoration.</h2>
+    <p class="muted" style="margin:0">
+      The Willie Frank Boyd Public Library serves Lumber City, Georgia as a community anchor for education, literacy,
+      workforce readiness, environmental learning, and community rebuilding.
+    </p>
+    <a class="btn" href="#download">Download the Official Library Overview (PDF)</a>
+  </section>
+
+  <section id="mission" class="card">
+    <h3 style="margin:0 0 8px">Mission</h3>
+    <p class="muted" style="margin:0">
+      To provide free and reliable access to books, education, technology, and community resources while supporting
+      long-term restoration in an underserved rural community.
+    </p>
+  </section>
+
+  <section id="departments" class="card">
+    <h3 style="margin:0 0 8px">Departments</h3>
+    <ul class="muted">
+      <li><b>Education & Literacy:</b> tutoring, reading programs, homework support</li>
+      <li><b>Technology & Digital Access:</b> computers, printing, digital literacy</li>
+      <li><b>Workforce Development:</b> resumes, job readiness, training pathways</li>
+      <li><b>Environmental Learning & Community Renewal:</b> education, clean-up coordination</li>
+      <li><b>History, Culture & Identity:</b> archives, oral history, community heritage</li>
+      <li><b>Community Support & Safety:</b> referrals, preparedness, safe public space</li>
+    </ul>
+  </section>
+
+  <section id="access" class="card">
+    <h3 style="margin:0 0 8px">Access Hours</h3>
+    <div class="row">
+      <div class="card" style="margin:0">
+        <b>Residents of Lumber City</b>
+        <div class="muted">Monday–Saturday</div>
+        <div style="margin-top:6px;font-weight:800">5:00 AM – 10:00 PM</div>
+      </div>
+      <div class="card" style="margin:0">
+        <b>Non-Residents</b>
+        <div class="muted">Monday–Saturday</div>
+        <div style="margin-top:6px;font-weight:800">7:00 AM – 8:00 PM</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="donations" class="card">
+    <h3 style="margin:0 0 8px">Donations</h3>
+    <p class="muted" style="margin:0">
+      Donations support the library’s public mission. We accept material donations, services, and financial support.
+    </p>
+    <ul class="muted">
+      <li>Books, educational materials, shelving, tables, chairs</li>
+      <li>Computers, printers, routers, and basic tech supplies</li>
+      <li>Facility support: flooring supplies, paint, lighting, tools</li>
+    </ul>
+    <p class="muted" style="margin-top:10px;margin-bottom:0">
+      To donate: email <b>williefrankboydpl@gmail.com</b> or call <b>(407) 692-7867</b>.
+    </p>
+  </section>
+
+  <section id="download" class="card">
+    <h3 style="margin:0 0 8px">Official Library Overview (PDF)</h3>
+    <p class="muted" style="margin:0">
+      For grant reviewers, donors, and partners, download the official overview document here:
+    </p>
+    <a class="btn" href="Willie-Frank-Boyd-Public-Library_Official-Overview.pdf">
+      Download PDF
+    </a>
+    <p class="muted" style="margin-top:10px">
+      If the button doesn’t work, confirm the PDF file name matches exactly.
+    </p>
+  </section>
+
+  <footer>
+    © <span id="y"></span> Willie Frank Boyd Public Library. All rights reserved.
+  </footer>
+</main>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
